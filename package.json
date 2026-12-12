@@ -1,0 +1,29 @@
+{
+  "name": "pdoom-hold-on",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  },
+  "scripts": {
+    "test": "node test.cjs",
+    "sample": "node render.cjs film 0 90 640 2",
+    "silent": "node render.cjs silent 0 4700 1920 4",
+    "render": "python subtitles.py && node render.cjs film 0 4700 1920 4",
+    "poster": "node poster.cjs",
+    "verify": "python verify.py",
+    "portable": "python portable.py",
+    "audit": "node render.cjs audit frames 320 1",
+    "captions": "python captions/build.py",
+    "bilingual": "python captions/build.py render"
+  },
+  "description": "Hold On | A procedural Canvas music video for I’m Upping My P(doom)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MrH0v0/pdoom-hold-on.git"
+  }
+}
