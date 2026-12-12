@@ -4,9 +4,9 @@
 
 ## Song and context
 
-- The animation was timed to *I’m Upping My P(doom)*. See [osmarks’ account of the song and its contributors](https://docs.osmarks.net/hypha/p%28doom%29_song_objectively_correct_interpretation) for the writing and production history.
+- The animation was timed to *I’m Upping My P(doom)*. Credits include osmarks, MusicPerson and contributors from the EleutherAI Discord. See [osmarks’ account of the song and its contributors](https://docs.osmarks.net/hypha/p%28doom%29_song_objectively_correct_interpretation) for the writing and production history.
 - [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo) and [the reference video](https://youtu.be/8j-hR4fJywU) inspired the project. The reference repository provided the local playback version and an initial cue reference. The timing in this cut uses the local recording and original animation staging.
-- Reference audio SHA-256 is `7cdd9e61061f5f118370e58a9c46666a3ee92b8442e8b7fae497d992991c6647`. No audio, full song lyrics, lyric translation or finished soundtrack video is distributed here. The project’s MIT license does not cover them.
+- Reference audio SHA-256 is `7cdd9e61061f5f118370e58a9c46666a3ee92b8442e8b7fae497d992991c6647`. The [release assets](https://github.com/MrH0v0/pdoom-hold-on/releases/tag/v1.0.0) use the [Claude-Pop version by deckard](https://x.com/slimer48484/status/2097752569212756134) from [JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo/blob/main/assets/pdoom.mp3). The song, recording, lyrics and translation remain outside the project’s MIT license.
 - The probability readings and events in this film are fictional. The Chinese notes in `notes.json` explain visual references.
 
 ## Other materials

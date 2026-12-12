@@ -8,7 +8,7 @@ H teaches a robot to catch him. When it locks him inside a glass case, he has to
 
 **121 shots · 4,700 frames · 1920 × 1080 · 30 fps · 2:36.67**
 
-[分镜 / Storyboard](SPEC.md) · [运行 / Run](#run) · [MIT](LICENSE) · [Credits](CREDITS.md)
+[母版、字幕和音频 / Media](https://github.com/MrH0v0/pdoom-hold-on/releases/tag/v1.0.0) · [分镜 / Storyboard](SPEC.md) · [运行 / Run](#run) · [MIT](LICENSE) · [Credits](CREDITS.md)
 
 ## 谁先松手
 
@@ -24,7 +24,7 @@ H teaches a robot to catch him. When it locks him inside a glass case, he has to
 
 **直接看**　下载并解压仓库，打开 `index.html`。点击画面或按空格播放，拖动时间条定位，左右键跳转五秒。默认无声。选择 **载入音频** 可同步播放有权使用的本机音频，文件只在本机读取。
 
-**Quick preview**　Open `index.html` in a modern browser, then click the canvas. No build or server is needed. Use **Audio** to select your own local track. The animation runs without it. The recording and song lyrics are excluded from this repository.
+**Quick preview**　Open `index.html` in a modern browser, then click the canvas. No build or server is needed. Use **Audio** to select your own local track. The animation runs without it. The [release](https://github.com/MrH0v0/pdoom-hold-on/releases/tag/v1.0.0) provides the media separately from the source code.
 
 ### Render
 
@@ -47,7 +47,7 @@ npm run silent
 
 ### With sound
 
-Add a local copy you have permission to use at `assets/pdoom.mp3`. The reference cut starts at 0 and runs 156.65 seconds. You also need Python 3.11+, FFmpeg and ffprobe on PATH. The commands below overwrite the named outputs.
+Download [`pdoom.mp3`](https://github.com/MrH0v0/pdoom-hold-on/releases/download/v1.0.0/pdoom.mp3) into `assets/` or supply your own authorized recording at `assets/pdoom.mp3`. The reference cut starts at 0 and runs 156.65 seconds. You also need Python 3.11+, FFmpeg and ffprobe on PATH. The commands below overwrite the named outputs.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -59,9 +59,9 @@ npm run verify
 
 ### Bilingual captions
 
-双语字幕工具保留了定稿的 47 个时间段、225 组起唱点和逐镜头位置。使用 [captions/README.md](captions/README.md) 中的示例即可试排自己的文字。
+从 [v1.0.0](https://github.com/MrH0v0/pdoom-hold-on/releases/tag/v1.0.0) 下载[有声母版](https://github.com/MrH0v0/pdoom-hold-on/releases/download/v1.0.0/Hold-On-1080p.mp4)和 [ASS 字幕](https://github.com/MrH0v0/pdoom-hold-on/releases/download/v1.0.0/Hold-On-Bilingual.ass)，在播放器里载入字幕即可看到逐词高亮。母版没有压入歌词，另有可关闭的中文典故注释。需要纯文本时可用 [SRT](https://github.com/MrH0v0/pdoom-hold-on/releases/download/v1.0.0/Hold-On-Bilingual.srt)。
 
-Run `python captions/build.py demo` for an original two-line sample. Supply your own licensed text to build the full karaoke track.
+To recreate the bilingual cut, place `Hold-On-1080p.mp4` in the project root and [`lyrics.tsv`](https://github.com/MrH0v0/pdoom-hold-on/releases/download/v1.0.0/lyrics.tsv) in `captions/`. Run `npm run bilingual` with FFmpeg and libass installed. See the [caption guide](captions/README.md) for styling and timing.
 
 ### Edit the film
 
